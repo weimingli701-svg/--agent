@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/
+.DS_Store
+1panel-v2.1.3-linux-arm64/
+1panel-v2.1.3-linux-arm64.tar.gz
